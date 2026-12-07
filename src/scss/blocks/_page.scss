@@ -1,0 +1,96 @@
+@use '../variables' as vars;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: vars.$font-primary;
+  font-size: 14px;
+  line-height: 1.5;
+  color: vars.$color-text;
+  background-color: vars.$color-bg;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.page {
+  width: 100%;
+  max-width: vars.$bp-wide;
+  margin: 0 auto;
+  min-height: 100vh;
+  background-color: vars.$color-bg;
+
+  @media (min-width: vars.$bp-desktop) {
+    display: flex;
+    align-items: flex-start;
+  }
+
+  &__content {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
+.container {
+  width: 100%;
+  padding: 0 16px;
+  margin: 0 auto;
+
+  @media (min-width: vars.$bp-tablet) {
+    padding: 0 24px;
+  }
+
+  @media (min-width: vars.$bp-desktop) {
+    padding: 0 32px;
+  }
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: vars.$color-accent;
+  color: vars.$color-surface;
+  flex-shrink: 0;
+  transition: background-color vars.$transition-fast, transform vars.$transition-fast;
+
+  &:hover,
+  &:focus-visible {
+    background-color: vars.$color-accent-hover;
+    transform: scale(1.06);
+    outline: none;
+  }
+
+  &:active {
+    transform: scale(0.96);
+  }
+}

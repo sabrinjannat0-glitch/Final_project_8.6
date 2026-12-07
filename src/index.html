@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaRepair — Service &amp; Support</title>
+</head>
+<body>
+  <div class="page">
+    <div class="sidebar__overlay" aria-hidden="true"></div>
+
+    <aside class="sidebar" aria-label="Primary navigation">
+      <div class="sidebar__top">
+        <div class="sidebar__header">
+          <div class="sidebar__brand">
+            <button type="button" class="icon-btn sidebar__close-btn" aria-label="Close navigation menu">
+              <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M14.2421 0.292893C14.6326 -0.0976311 15.2666 -0.0976311 15.6572 0.292893L15.7792 0.414964C16.1697 0.805488 16.1697 1.43948 15.7792 1.83L9.57317 8.03606L15.7792 14.2421C16.1697 14.6326 16.1697 15.2666 15.7792 15.6572L15.6572 15.7792C15.2666 16.1697 14.6326 16.1697 14.2421 15.7792L8.03606 9.57317L1.83 15.7792C1.43948 16.1697 0.805488 16.1697 0.414964 15.7792L0.292893 15.6572C-0.0976311 15.2666 -0.0976311 14.6326 0.292893 14.2421L6.49895 8.03606L0.292893 1.83C-0.0976311 1.43948 -0.0976311 0.805488 0.292893 0.414964L0.414964 0.292893C0.805488 -0.0976311 1.43948 -0.0976311 1.83 0.292893L8.03606 6.49895L14.2421 0.292893Z" fill="white"/>
+              </svg>
+            </button>
+            <a href="#" class="sidebar__logo" aria-label="NovaRepair Home">
+              <svg width="98" height="52" viewBox="0 0 98 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M36.0944 0.25C35.5422 0.25 35.0944 0.697715 35.0944 1.25V5.52495C35.0944 6.07724 35.5422 6.52495 36.0944 6.52495H72.4214C82.5484 6.52495 90.5019 14.3216 90.5019 24.4144C90.5019 24.7 90.7333 24.9315 91.0189 24.9315H96.2811C96.5667 24.9315 96.7981 24.7 96.7981 24.4144C96.7981 10.9252 85.9561 0.25 72.4214 0.25H36.0944Z" fill="#6B7B84" stroke="#80949F" stroke-width="0.5"/>
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M6.63075 25.3698C6.63075 25.1277 6.43452 24.9315 6.19246 24.9315H0.68829C0.446229 24.9315 0.25 25.1277 0.25 25.3698C0.25 39.0192 10.4732 50.2886 23.6927 51.0262L66.0343 51.0639C66.5869 51.0644 67.0352 50.6166 67.0352 50.0639V45.4843C67.0352 44.932 66.5875 44.4843 66.0352 44.4843H25.1505C14.9142 44.456 6.63075 35.9406 6.63075 25.3698Z" fill="#6B7B84" stroke="#80949F" stroke-width="0.5"/>
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M27.6655 39.45C30.4043 39.45 32.6856 38.9179 34.9389 37.8231L35.0944 37.6775V29.8431L34.2513 30.9225C32.6288 32.6954 30.4499 33.6713 27.9848 33.6713C23.3932 33.6713 18.7815 30.7034 18.7815 25.0314C18.7815 20.745 21.9621 16.1896 27.8233 16.1896C28.9928 16.1896 31.837 16.4661 34.2472 19.0256L35.0944 20.0693V12.2703L34.9457 12.1229C32.6498 10.9723 30.3083 10.413 27.6377 10.413C23.0707 10.413 19.5061 11.6153 16.6678 14.0865C14.8675 15.6353 11.8648 19.1061 11.8648 24.9499C11.8648 29.2706 13.4033 32.6451 16.6909 35.572C19.7492 38.2538 23.1403 39.45 27.6655 39.45Z" fill="#6B7B84"/>
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M47.4352 16.9463H48.7995C50.051 16.9463 51.4773 17.0146 52.5569 17.7504C53.084 18.127 53.9685 18.9987 53.9685 20.582C53.9685 21.7521 53.4514 22.8012 52.5974 23.4558C51.5024 24.2507 50.2008 24.2051 49.155 24.2051H47.4352V16.9463ZM50.5009 29.4754C53.7323 29.4754 56.2617 28.5434 58.0182 26.7874C60.1789 24.6311 60.5018 21.6649 60.5018 20.1011C60.5018 18.4279 60.1052 15.1642 57.4451 12.8011C55.2646 10.8904 52.9381 10.413 49.6563 10.413H40.9018V39.45H47.5604V29.4754H50.5009Z" fill="#6B7B84"/>
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M80.4769 24.1263C79.0292 22.8436 77.0085 22.1001 74.7149 21.3289C73.0808 20.7602 72.1804 20.447 71.5801 19.8997C71.1063 19.4975 70.8951 19.0609 70.8951 18.4838C70.8951 17.2198 71.754 15.8689 74.1653 15.8689C75.804 15.8689 77.176 16.5696 78.2436 17.9506L78.6674 18.499L82.1836 14.0232L81.863 13.7021C79.7125 11.55 76.8787 10.413 73.6678 10.413C67.1895 10.413 64.2896 14.6275 64.2896 18.8044C64.2896 21.0458 65.089 22.8536 66.6605 24.1751C68.0676 25.381 69.7834 26.0567 71.4293 26.6083L71.6153 26.6699C73.0769 27.153 74.5884 27.653 75.4912 28.461C76.1193 29.0381 76.3993 29.6652 76.3993 30.4943C76.3993 32.3944 74.9029 33.6713 72.6759 33.6713C70.9155 33.6713 68.5974 32.8084 67.371 30.3872L67.0502 29.7529L62.6796 33.7987L62.9374 34.1632C64.3318 36.1376 67.4784 39.45 72.8832 39.45C78.843 39.45 83.0056 35.6184 83.0056 30.1327C83.0056 26.995 81.629 25.1328 80.4769 24.1263Z" fill="#6B7B84"/>
+              </svg>
+            </a>
+          </div>
+          <button type="button" class="icon-btn sidebar__search-btn" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M12.5006 11.0006H11.7106L11.4306 10.7306C12.6306 9.33063 13.2506 7.42063 12.9106 5.39063C12.4406 2.61063 10.1206 0.390626 7.32063 0.0506256C3.09063 -0.469374 -0.469374 3.09063 0.0506256 7.32063C0.390626 10.1206 2.61063 12.4406 5.39063 12.9106C7.42063 13.2506 9.33063 12.6306 10.7306 11.4306L11.0006 11.7106V12.5006L15.2606 16.7506C15.6706 17.1606 16.3306 17.1606 16.7406 16.7506L16.7506 16.7406C17.1606 16.3306 17.1606 15.6706 16.7506 15.2606L12.5006 11.0006ZM6.50063 11.0006C4.01063 11.0006 2.00063 8.99063 2.00063 6.50063C2.00063 4.01063 4.01063 2.00063 6.50063 2.00063C8.99063 2.00063 11.0006 4.01063 11.0006 6.50063C11.0006 8.99063 8.99063 11.0006 6.50063 11.0006Z" fill="white"/>
+            </svg>
+          </button>
+        </div>
+
+        <nav class="sidebar__nav" aria-label="Main sections">
+          <ul class="sidebar__menu">
+            <li class="sidebar__menu-item sidebar__menu-item--state--active">
+              <a href="#services" class="sidebar__menu-link">Equipment Repair</a>
+            </li>
+            <li class="sidebar__menu-item">
+              <a href="#brands" class="sidebar__menu-link">Services and solutions</a>
+            </li>
+            <li class="sidebar__menu-item">
+              <a href="#devices" class="sidebar__menu-link">Corporate clients</a>
+            </li>
+            <li class="sidebar__menu-item">
+              <a href="#prices" class="sidebar__menu-link">Equipment Sellers</a>
+            </li>
+            <li class="sidebar__menu-item">
+              <a href="#" class="sidebar__menu-link">Partners</a>
+            </li>
+            <li class="sidebar__menu-item">
+              <a href="#" class="sidebar__menu-link">Manufacturers</a>
+            </li>
+            <li class="sidebar__menu-item">
+              <a href="#" class="sidebar__menu-link">Our service centers</a>
+            </li>
+            <li class="sidebar__menu-item">
+              <a href="#footer" class="sidebar__menu-link">Contacts</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="sidebar__footer">
+        <div class="sidebar__contacts">
+          <button type="button" class="icon-btn" aria-label="Call us">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M1.7601 12.25L4.3001 11.96C4.9101 11.89 5.5101 12.1 5.9401 12.53L7.7801 14.37C10.6101 12.93 12.9301 10.62 14.3701 7.78L12.5201 5.93C12.0901 5.5 11.8801 4.9 11.9501 4.29L12.2401 1.77C12.3601 0.76 13.2101 0 14.2301 0H15.9601C17.0901 0 18.0301 0.94 17.9601 2.07C17.4301 10.61 10.6001 17.43 2.0701 17.96C0.940098 18.03 9.91821e-05 17.09 9.91821e-05 15.96V14.23C-0.00990105 13.22 0.750097 12.37 1.7601 12.25Z" fill="white"/>
+            </svg>
+          </button>
+          <button type="button" class="icon-btn" aria-label="Send message">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M18 0H2C0.9 0 0.01 0.9 0.01 2L0 20L4 15H18C19.1 15 20 14.1 20 13V2C20 0.9 19.1 0 18 0ZM11 11H5C4.45 11 4 10.55 4 10C4 9.45 4.45 9 5 9H11C11.55 9 12 9.45 12 10C12 10.55 11.55 11 11 11ZM15 6H5C4.45 6 4 5.55 4 5C4 4.45 4.45 4 5 4H15C15.55 4 16 4.45 16 5C16 5.55 15.55 6 15 6Z" fill="white"/>
+            </svg>
+          </button>
+          <button type="button" class="icon-btn" aria-label="Profile">
+            <svg width="20" height="18" viewBox="0 0 20 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10.5 9C12.9853 9 15 6.98528 15 4.5C15 2.01472 12.9853 0 10.5 0C8.01472 0 6 2.01472 6 4.5C6 6.98528 8.01472 9 10.5 9Z" fill="white"/>
+              <path d="M0.0165859 16.6118C-0.113065 17.3412 0.535191 18 1.33903 18H18.6604C19.4902 18 20.1125 17.3412 19.9829 16.6118C19.2309 12.4 15.0561 10 9.99973 10C4.94333 10 0.768563 12.4 0.0165859 16.6118Z" fill="white"/>
+            </svg>
+          </button>
+        </div>
+        <a href="mailto:support@novarepair.io" class="sidebar__email">support@novarepair.io</a>
+        <a href="tel:+78008908900" class="sidebar__phone">8 800 890 8900</a>
+        <div class="sidebar__langs">
+          <a href="#" class="sidebar__lang-btn sidebar__lang-btn--state--active">RU</a>
+          <a href="#" class="sidebar__lang-btn">EN</a>
+          <a href="#" class="sidebar__lang-btn">CH</a>
+        </div>
+      </div>
+    </aside>
+
+    <div class="page__content">
+      <header class="header">
+        <div class="header__left">
+          <button
+            type="button"
+            class="icon-btn header__burger-btn"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+          >
+            <svg width="18" height="16" viewBox="0 0 18 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M13 14C13.5523 14 14 14.4477 14 15C14 15.5523 13.5523 16 13 16H1C0.447715 16 0 15.5523 0 15C0 14.4477 0.447715 14 1 14H13ZM9 7C9.55228 7 10 7.44772 10 8C10 8.55228 9.55228 9 9 9H1C0.447715 9 0 8.55228 0 8C0 7.44772 0.447715 7 1 7H9ZM17 0C17.5523 0 18 0.447715 18 1C18 1.55228 17.5523 2 17 2H1C0.447715 2 0 1.55228 0 1C0 0.447715 0.447715 0 1 0H17Z" fill="white"/>
+            </svg>
+          </button>
+          <a href="#" class="header__logo" aria-label="NovaRepair Home">
+            <svg width="98" height="52" viewBox="0 0 98 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M36.0944 0.25C35.5422 0.25 35.0944 0.697715 35.0944 1.25V5.52495C35.0944 6.07724 35.5422 6.52495 36.0944 6.52495H72.4214C82.5484 6.52495 90.5019 14.3216 90.5019 24.4144C90.5019 24.7 90.7333 24.9315 91.0189 24.9315H96.2811C96.5667 24.9315 96.7981 24.7 96.7981 24.4144C96.7981 10.9252 85.9561 0.25 72.4214 0.25H36.0944Z" fill="#6B7B84" stroke="#80949F" stroke-width="0.5"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M6.63075 25.3697C6.63075 25.1276 6.43452 24.9314 6.19246 24.9314H0.68829C0.446229 24.9314 0.25 25.1276 0.25 25.3697C0.25 39.0191 10.4732 50.2885 23.6927 51.0261L66.0343 51.0638C66.5869 51.0643 67.0352 50.6165 67.0352 50.0638V45.4842C67.0352 44.9319 66.5875 44.4842 66.0352 44.4842H25.1505C14.9142 44.4559 6.63075 35.9405 6.63075 25.3697Z" fill="#6B7B84" stroke="#80949F" stroke-width="0.5"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M27.6654 39.4499C30.4043 39.4499 32.6856 38.9178 34.9388 37.823L35.0944 37.6774V29.843L34.2512 30.9224C32.6288 32.6953 30.4499 33.6712 27.9847 33.6712C23.3931 33.6712 18.7815 30.7033 18.7815 25.0313C18.7815 20.7449 21.962 16.1895 27.8233 16.1895C28.9928 16.1895 31.8369 16.466 34.2471 19.0255L35.0944 20.0692V12.2702L34.9457 12.1228C32.6498 10.9722 30.3082 10.4128 27.6376 10.4128C23.0706 10.4128 19.506 11.6152 16.6678 14.0864C14.8674 15.6352 11.8647 19.106 11.8647 24.9497C11.8647 29.2705 13.4033 32.645 16.6908 35.5718C19.7491 38.2537 23.1402 39.4499 27.6654 39.4499Z" fill="#6B7B84"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M47.4351 16.9463H48.7994C50.0508 16.9463 51.4772 17.0146 52.5568 17.7504C53.0839 18.127 53.9684 18.9987 53.9684 20.582C53.9684 21.7521 53.4513 22.8012 52.5973 23.4558C51.5023 24.2507 50.2007 24.2051 49.1549 24.2051H47.4351V16.9463ZM50.5009 29.4753C53.7323 29.4753 56.2617 28.5433 58.0182 26.7873C60.1789 24.631 60.5019 21.6648 60.5019 20.101C60.5019 18.4277 60.1052 15.1641 57.4451 12.801C55.2647 10.8903 52.9381 10.4128 49.6563 10.4128H40.9019V39.4499H47.5604V29.4753H50.5009Z" fill="#6B7B84"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M80.4769 24.1261C79.0293 22.8435 77.0085 22.1 74.715 21.3288C73.0808 20.7601 72.1804 20.4469 71.5802 19.8996C71.1064 19.4974 70.8951 19.0608 70.8951 18.4837C70.8951 17.2196 71.754 15.8688 74.1653 15.8688C75.804 15.8688 77.1761 16.5695 78.2436 17.9505L78.6674 18.4989L82.1837 14.023L81.8631 13.702C79.7126 11.5499 76.8788 10.4128 73.6679 10.4128C67.1896 10.4128 64.2897 14.6274 64.2897 18.8043C64.2897 21.0457 65.089 22.8535 66.6606 24.1749C68.0676 25.3809 69.7835 26.0566 71.4293 26.6081L71.6154 26.6698C73.0769 27.1529 74.5885 27.6529 75.4913 28.4609C76.1194 29.038 76.3993 29.6651 76.3993 30.4942C76.3993 32.3942 74.903 33.6712 72.676 33.6712C70.9156 33.6712 68.5975 32.8083 67.3711 30.3871L67.0503 29.7528L62.6797 33.7985L62.9374 34.1631C64.3319 36.1375 67.4784 39.4499 72.8833 39.4499C78.843 39.4499 83.0056 35.6183 83.0056 30.1326C83.0056 26.9949 81.629 25.1327 80.4769 24.1261Z" fill="#6B7B84"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="header__actions">
+          <div class="header__contacts">
+            <button type="button" class="icon-btn" aria-label="Call us">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M1.7601 12.25L4.3001 11.96C4.9101 11.89 5.5101 12.1 5.9401 12.53L7.7801 14.37C10.6101 12.93 12.9301 10.62 14.3701 7.78L12.5201 5.93C12.0901 5.5 11.8801 4.9 11.9501 4.29L12.2401 1.77C12.3601 0.76 13.2101 0 14.2301 0H15.9601C17.0901 0 18.0301 0.94 17.9601 2.07C17.4301 10.61 10.6001 17.43 2.0701 17.96C0.940098 18.03 9.91821e-05 17.09 9.91821e-05 15.96V14.23C-0.00990105 13.22 0.750097 12.37 1.7601 12.25Z" fill="white"/>
+              </svg>
+            </button>
+            <button type="button" class="icon-btn" aria-label="Send message">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M18 0H2C0.9 0 0.01 0.9 0.01 2L0 20L4 15H18C19.1 15 20 14.1 20 13V2C20 0.9 19.1 0 18 0ZM11 11H5C4.45 11 4 10.55 4 10C4 9.45 4.45 9 5 9H11C11.55 9 12 9.45 12 10C12 10.55 11.55 11 11 11ZM15 6H5C4.45 6 4 5.55 4 5C4 4.45 4.45 4 5 4H15C15.55 4 16 4.45 16 5C16 5.55 15.55 6 15 6Z" fill="white"/>
+              </svg>
+            </button>
+            <button type="button" class="icon-btn" aria-label="Profile">
+              <svg width="20" height="18" viewBox="0 0 20 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10.5 9C12.9853 9 15 6.98528 15 4.5C15 2.01472 12.9853 0 10.5 0C8.01472 0 6 2.01472 6 4.5C6 6.98528 8.01472 9 10.5 9Z" fill="white"/>
+                <path d="M0.0165859 16.6118C-0.113065 17.3412 0.535191 18 1.33903 18H18.6604C19.4902 18 20.1125 17.3412 19.9829 16.6118C19.2309 12.4 15.0561 10 9.99973 10C4.94333 10 0.768563 12.4 0.0165859 16.6118Z" fill="white"/>
+              </svg>
+            </button>
+          </div>
+          <div class="header__service-links">
+            <button type="button" class="icon-btn" aria-label="Submit a request">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8.2581 13.4583L8.6668 13.0494L6.95 11.3322L6.5412 11.7411L6.3368 11.5367C6.0098 11.1687 5.6828 10.9643 5.3558 11.0052C5.1105 11.0052 4.9061 11.1687 4.7426 11.414C4.4973 11.8229 4.62 12.2726 4.6608 12.5588C4.6608 12.6406 4.7017 12.6815 4.7017 12.7632C4.7017 12.8859 4.7017 13.0494 4.4156 13.0903C4.0068 13.213 3.4754 13.3356 2.944 13.6218C2.2082 14.0307 1.7176 14.3987 1.4315 14.7666C-0.08098 16.7291 0.0008 18.4055 0.0008 18.4872C0.0008 18.6099 0.0417 18.6917 0.1234 18.7325L1.2271 19.8773C1.3089 19.9591 1.3906 20 1.4724 20C1.4724 20 1.5133 20 1.595 20C2.0038 20 3.4754 19.9182 5.1922 18.569C5.5601 18.2828 5.928 17.7922 6.3368 17.0562C6.623 16.5656 6.7865 16.0341 6.8682 15.5844C6.95 15.2982 7.0726 15.2982 7.1953 15.2982C7.2361 15.2982 7.3179 15.339 7.3996 15.339C7.5631 15.3799 7.7267 15.4208 7.931 15.4208C8.1354 15.4208 8.3398 15.3799 8.5442 15.2573C8.7895 15.0937 8.953 14.8893 8.9939 14.644C9.0347 14.3169 8.8712 13.9898 8.5033 13.7036L8.2581 13.4583Z" fill="white"/>
+                <path d="M16.884 4.8784L18.0188 4.326C18.0609 4.2835 18.1449 4.241 18.1869 4.1986L19.9101 1.8616C20.0362 1.6916 20.0362 1.4367 19.8681 1.3092L18.6913 0.1195C18.5652 -0.00801 18.313 -0.0505 18.1449 0.077L15.8333 1.8191C15.7913 1.8616 15.7493 1.9041 15.7072 1.989L15.1609 3.1363L11 7.2154L12.7652 9L16.884 4.8784Z" fill="white"/>
+              </svg>
+            </button>
+            <button type="button" class="icon-btn" aria-label="Repair status">
+              <svg width="16" height="20" viewBox="0 0 16 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15 0C15.5523 0 16 0.447715 16 1V18.5C15.1716 18.5 14.5 19.1716 14.5 20H13.5C13.5 19.1716 12.8284 18.5 12 18.5C11.1716 18.5 10.5 19.1716 10.5 20H9.5C9.5 19.1716 8.82843 18.5 8 18.5C7.17157 18.5 6.5 19.1716 6.5 20H5.5C5.5 19.1716 4.82843 18.5 4 18.5C3.17157 18.5 2.5 19.1716 2.5 20H1.5C1.5 19.1716 0.828427 18.5 0 18.5V1C0 0.447715 0.447715 0 1 0H15ZM7.85352 3.87988C4.94922 3.41998 2.4954 5.8259 2.85938 8.71094C3.08937 10.5322 4.5279 12.0473 6.33008 12.3828C7.4706 12.5935 8.55342 12.3439 9.41602 11.7881L11.5254 13.8975C11.8993 14.2711 12.5131 14.271 12.8965 13.8877C13.2701 13.5139 13.2701 12.9002 12.8965 12.5264L10.7871 10.4268C11.3238 9.5737 11.5825 8.5483 11.4004 7.43652C11.1032 5.644 9.6557 4.1675 7.85352 3.87988ZM7.05859 5.70605C8.3574 5.70605 9.412 6.7598 9.41211 8.05859C9.41211 9.3574 8.3574 10.4121 7.05859 10.4121C5.7598 10.412 4.70605 9.3574 4.70605 8.05859C4.70605 6.7599 5.7599 5.70605 7.05859 5.70605Z" fill="white"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="main">
+        <section id="services" class="services">
+          <div class="services__top">
+            <h1 class="services__title">Service and Support</h1>
+            <div class="services__quick-actions container">
+              <button type="button" class="services__action-btn">
+                <span>Submit a request</span>
+                <span class="icon-btn" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M8.2581 13.4583L8.6668 13.0494L6.95 11.3322L6.5412 11.7411L6.3368 11.5367C6.0098 11.1687 5.6828 10.9643 5.3558 11.0052C5.1105 11.0052 4.9061 11.1687 4.7426 11.414C4.4973 11.8229 4.62 12.2726 4.6608 12.5588C4.6608 12.6406 4.7017 12.6815 4.7017 12.7632C4.7017 12.8859 4.7017 13.0494 4.4156 13.0903C4.0068 13.213 3.4754 13.3356 2.944 13.6218C2.2082 14.0307 1.7176 14.3987 1.4315 14.7666C-0.08098 16.7291 0.0008 18.4055 0.0008 18.4872C0.0008 18.6099 0.0417 18.6917 0.1234 18.7325L1.2271 19.8773C1.3089 19.9591 1.3906 20 1.4724 20C1.4724 20 1.5133 20 1.595 20C2.0038 20 3.4754 19.9182 5.1922 18.569C5.5601 18.2828 5.928 17.7922 6.3368 17.0562C6.623 16.5656 6.7865 16.0341 6.8682 15.5844C6.95 15.2982 7.0726 15.2982 7.1953 15.2982C7.2361 15.2982 7.3179 15.339 7.3996 15.339C7.5631 15.3799 7.7267 15.4208 7.931 15.4208C8.1354 15.4208 8.3398 15.3799 8.5442 15.2573C8.7895 15.0937 8.953 14.8893 8.9939 14.644C9.0347 14.3169 8.8712 13.9898 8.5033 13.7036L8.2581 13.4583Z" fill="white"/>
+                    <path d="M16.884 4.8784L18.0188 4.326C18.0609 4.2835 18.1449 4.241 18.1869 4.1986L19.9101 1.8616C20.0362 1.6916 20.0362 1.4367 19.8681 1.3092L18.6913 0.1195C18.5652 -0.00801 18.313 -0.0505 18.1449 0.077L15.8333 1.8191C15.7913 1.8616 15.7493 1.9041 15.7072 1.989L15.1609 3.1363L11 7.2154L12.7652 9L16.884 4.8784Z" fill="white"/>
+                  </svg>
+                </span>
+              </button>
+              <button type="button" class="services__action-btn">
+                <span>Repair status</span>
+                <span class="icon-btn" aria-hidden="true">
+                  <svg width="16" height="20" viewBox="0 0 16 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M15 0C15.5523 0 16 0.447715 16 1V18.5C15.1716 18.5 14.5 19.1716 14.5 20H13.5C13.5 19.1716 12.8284 18.5 12 18.5C11.1716 18.5 10.5 19.1716 10.5 20H9.5C9.5 19.1716 8.82843 18.5 8 18.5C7.17157 18.5 6.5 19.1716 6.5 20H5.5C5.5 19.1716 4.82843 18.5 4 18.5C3.17157 18.5 2.5 19.1716 2.5 20H1.5C1.5 19.1716 0.828427 18.5 0 18.5V1C0 0.447715 0.447715 0 1 0H15ZM7.85352 3.87988C4.94922 3.41998 2.4954 5.8259 2.85938 8.71094C3.08937 10.5322 4.5279 12.0473 6.33008 12.3828C7.4706 12.5935 8.55342 12.3439 9.41602 11.7881L11.5254 13.8975C11.8993 14.2711 12.5131 14.271 12.8965 13.8877C13.2701 13.5139 13.2701 12.9002 12.8965 12.5264L10.7871 10.4268C11.3238 9.5737 11.5825 8.5483 11.4004 7.43652C11.1032 5.644 9.6557 4.1675 7.85352 3.87988ZM7.05859 5.70605C8.3574 5.70605 9.412 6.7598 9.41211 8.05859C9.41211 9.3574 8.3574 10.4121 7.05859 10.4121C5.7598 10.412 4.70605 9.3574 4.70605 8.05859C4.70605 6.7599 5.7599 5.70605 7.05859 5.70605Z" fill="white"/>
+                  </svg>
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <div class="container">
+            <ul class="services__tabs">
+              <li class="services__tab">
+                <a href="#brands" class="services__tab-link services__tab-link--state--active">Brands we repair</a>
+              </li>
+              <li class="services__tab">
+                <a href="#devices" class="services__tab-link">Devices we repair</a>
+              </li>
+              <li class="services__tab">
+                <a href="#prices" class="services__tab-link">Service prices</a>
+              </li>
+              <li class="services__tab">
+                <a href="#" class="services__tab-link">Address of service centers</a>
+              </li>
+              <li class="services__tab">
+                <a href="#" class="services__tab-link">Special prices</a>
+              </li>
+              <li class="services__tab">
+                <a href="#" class="services__tab-link">Reviews</a>
+              </li>
+            </ul>
+
+            <div class="services__about">
+              <div class="services__about-text">
+                <p class="services__paragraph">
+                  We are an authorized service center for Dell equipment repairs. Only with us can you repair your Dell laptop with the official manufacturer's warranty.
+                </p>
+                <p class="services__paragraph services__paragraph--view--tablet">
+                  We have been successfully operating since 1992 and have earned a reputation as a reliable partner.
+                </p>
+                <p class="services__paragraph services__paragraph--view--desktop">
+                  We have been successfully operating since 1992 and have earned a reputation as a reliable partner, as evidenced by our large number of loyal customers. We take pride in the fact that clients come to us through recommendations and, in turn, recommend us to their family and friends.
+                </p>
+                <button type="button" class="services__read-more">
+                  <img src="./img/ExpandIcon.svg" alt="" width="24" height="24">
+                  <span>Read more</span>
+                </button>
+              </div>
+              <div class="services__about-media">
+                <img src="./img/support-service.png" alt="NovaRepair service center">
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="brands" class="catalog catalog--type--brands">
+          <div class="catalog__header">
+            <div class="container">
+              <h2 class="catalog__title">Repair of equipment from various brands</h2>
+            </div>
+          </div>
+
+          <div class="container">
+            <div class="catalog__slider swiper">
+              <div class="catalog__list swiper-wrapper">
+                <div class="catalog__item swiper-slide">
+                  <a href="#" class="catalog__card">
+                    <img src="./img/lenovo.png" alt="Lenovo" class="catalog__brand-logo">
+                    <span class="catalog__card-arrow">
+                      <img src="./img/icon.svg" alt="">
+                    </span>
+                  </a>
+                </div>
+                <div class="catalog__item swiper-slide">
+                  <a href="#" class="catalog__card">
+                    <img src="./img/bosch.png" alt="Bosch" class="catalog__brand-logo">
+                    <span class="catalog__card-arrow">
+                      <img src="./img/icon.svg" alt="">
+                    </span>
+                  </a>
+                </div>
+                <div class="catalog__item swiper-slide">
+                  <a href="#" class="catalog__card">
+                    <img src="./img/hp.png" alt="HP" class="catalog__brand-logo">
+                    <span class="catalog__card-arrow">
+                      <img src="./img/icon.svg" alt="">
+                    </span>
+                  </a>
+                </div>
+                <div class="catalog__item swiper-slide">
+                  <a href="#" class="catalog__card">
+                    <img src="./img/apple.png" alt="Apple" class="catalog__brand-logo">
+                    <span class="catalog__card-arrow">
+                      <img src="./img/icon.svg" alt="">
+                    </span>
+                  </a>
+                </div>
+                <div class="catalog__item swiper-slide">
+                  <a href="#" class="catalog__card">
+                    <img src="./img/acer.png" alt="Acer" class="catalog__brand-logo">
+                    <span class="catalog__card-arrow">
+                      <img src="./img/icon.svg" alt="">
+                    </span>
+                  </a>
+                </div>
+                <div class="catalog__item swiper-slide">
+                  <a href="#" class="catalog__card">
+                    <img src="./img/samsung.png" alt="Samsung" class="catalog__brand-logo">
+                    <span class="catalog__card-arrow">
+                      <img src="./img/icon.svg" alt="">
+                    </span>
+                  </a>
+                </div>
+                <div class="catalog__item swiper-slide">
+                  <a href="#" class="catalog__card">
+                    <img src="./img/viewsonic.png" alt="ViewSonic" class="catalog__brand-logo">
+                    <span class="catalog__card-arrow">
+                      <img src="./img/icon.svg" alt="">
+                    </span>
+                  </a>
+                </div>
+                <div class="catalog__item swiper-slide">
+                  <a href="#" class="catalog__card">
+                    <img src="./img/sony.png" alt="Sony" class="catalog__brand-logo">
+                    <span class="catalog__card-arrow">
+                      <img src="./img/icon.svg" alt="">
+                    </span>
+                  </a>
+                </div>
+                <div class="catalog__item swiper-slide">
+                  <a href="#" class="catalog__card">
+                    <img src="./img/lenovo.png" alt="Lenovo" class="catalog__brand-logo">
+                    <span class="catalog__card-arrow">
+                      <img src="./img/icon.svg" alt="">
+                    </span>
+                  </a>
+                </div>
+                <div class="catalog__item swiper-slide">
+                  <a href="#" class="catalog__card">
+                    <img src="./img/bosch.png" alt="Bosch" class="catalog__brand-logo">
+                    <span class="catalog__card-arrow">
+                      <img src="./img/icon.svg" alt="">
+                    </span>
+                  </a>
+                </div>
+                <div class="catalog__item swiper-slide">
+                  <a href="#" class="catalog__card">
+                    <img src="./img/hp.png" alt="HP" class="catalog__brand-logo">
+                    <span class="catalog__card-arrow">
+                      <img src="./img/icon.svg" alt="">
+                    </span>
+                  </a>
+                </div>
+              </div>
+              <div class="catalog__pagination swiper-pagination"></div>
+            </div>
+
+            <div class="catalog__toggle-wrap">
+              <button type="button" class="catalog__toggle-btn" aria-expanded="false">
+                <img src="./img/ExpandIcon.svg" alt="" class="catalog__toggle-icon">
+                <span class="catalog__toggle-label">Show All</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section id="devices" class="catalog catalog--type--devices">
+          <div class="catalog__header">
+            <div class="container">
+              <h2 class="catalog__title">Repair of various types of equipment</h2>
+            </div>
+          </div>
+
+          <div class="container">
+            <div class="catalog__slider swiper">
+              <div class="catalog__list swiper-wrapper">
+                <div class="catalog__item swiper-slide">
+                  <a href="#" class="catalog__card catalog__card--type--device">
+                    <span class="catalog__device-name">Laptop Repair</span>
+                    <span class="catalog__card-arrow">
+                      <img src="./img/icon.svg" alt="">
+                    </span>
+                  </a>
+                </div>
+                <div class="catalog__item swiper-slide">
+                  <a href="#" class="catalog__card catalog__card--type--device">
+                    <span class="catalog__device-name">PC Repair</span>
+                    <span class="catalog__card-arrow">
+                      <img src="./img/icon.svg" alt="">
+                    </span>
+                  </a>
+                </div>
+                <div class="catalog__item swiper-slide">
+                  <a href="#" class="catalog__card catalog__card--type--device">
+                    <span class="catalog__device-name">Monitor Repair</span>
+                    <span class="catalog__card-arrow">
+                      <img src="./img/icon.svg" alt="">
+                    </span>
+                  </a>
+                </div>
+                <div class="catalog__item swiper-slide">
+                  <a href="#" class="catalog__card catalog__card--type--device">
+                    <span class="catalog__device-name">Keyboard Repair</span>
+                    <span class="catalog__card-arrow">
+                      <img src="./img/icon.svg" alt="">
+                    </span>
+                  </a>
+                </div>
+                <div class="catalog__item swiper-slide">
+                  <a href="#" class="catalog__card catalog__card--type--device">
+                    <span class="catalog__device-name">TV Repair</span>
+                    <span class="catalog__card-arrow">
+                      <img src="./img/icon.svg" alt="">
+                    </span>
+                  </a>
+                </div>
+                <div class="catalog__item swiper-slide">
+                  <a href="#" class="catalog__card catalog__card--type--device">
+                    <span class="catalog__device-name">Phone Repair</span>
+                    <span class="catalog__card-arrow">
+                      <img src="./img/icon.svg" alt="">
+                    </span>
+                  </a>
+                </div>
+                <div class="catalog__item swiper-slide">
+                  <a href="#" class="catalog__card catalog__card--type--device">
+                    <span class="catalog__device-name">Laptop Sales</span>
+                    <span class="catalog__card-arrow">
+                      <img src="./img/icon.svg" alt="">
+                    </span>
+                  </a>
+                </div>
+                <div class="catalog__item swiper-slide">
+                  <a href="#" class="catalog__card catalog__card--type--device">
+                    <span class="catalog__device-name">PC Sales</span>
+                    <span class="catalog__card-arrow">
+                      <img src="./img/icon.svg" alt="">
+                    </span>
+                  </a>
+                </div>
+              </div>
+              <div class="catalog__pagination swiper-pagination"></div>
+            </div>
+
+            <div class="catalog__toggle-wrap">
+              <button type="button" class="catalog__toggle-btn" aria-expanded="false">
+                <img src="./img/ExpandIcon.svg" alt="" class="catalog__toggle-icon">
+                <span class="catalog__toggle-label">Show All</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section id="prices" class="prices">
+          <div class="prices__header">
+            <div class="container">
+              <h2 class="prices__title">Service Prices</h2>
+            </div>
+          </div>
+
+          <div class="container">
+            <div class="prices__table-wrap">
+              <table class="prices__table">
+                <thead class="prices__thead">
+                  <tr>
+                    <th class="prices__th">Repair Service</th>
+                    <th class="prices__th">Price</th>
+                    <th class="prices__th">Deadline</th>
+                  </tr>
+                </thead>
+                <tbody class="prices__tbody">
+                  <tr class="prices__row">
+                    <td class="prices__cell" data-label="Repair Service">Diagnostics</td>
+                    <td class="prices__cell" data-label="Price">Free of charge</td>
+                    <td class="prices__cell prices__cell--type--action" data-label="Deadline">
+                      <div class="prices__deadline-wrap">
+                        <span>30 min</span>
+                        <button type="button" class="prices__order-btn">
+                          <span>Order</span>
+                          <img src="./img/dropdown.svg" alt="">
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr class="prices__row">
+                    <td class="prices__cell" data-label="Repair Service">Display Replacement</td>
+                    <td class="prices__cell" data-label="Price">1,000₽</td>
+                    <td class="prices__cell prices__cell--type--action" data-label="Deadline">
+                      <div class="prices__deadline-wrap">
+                        <span>30 - 120 min</span>
+                        <button type="button" class="prices__order-btn">
+                          <span>Order</span>
+                          <img src="./img/dropdown.svg" alt="">
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr class="prices__row">
+                    <td class="prices__cell" data-label="Repair Service">Polyphonic speaker replacement</td>
+                    <td class="prices__cell" data-label="Price">1,000₽</td>
+                    <td class="prices__cell prices__cell--type--action" data-label="Deadline">
+                      <div class="prices__deadline-wrap">
+                        <span>30 - 120 min</span>
+                        <button type="button" class="prices__order-btn">
+                          <span>Order</span>
+                          <img src="./img/dropdown.svg" alt="">
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr class="prices__row">
+                    <td class="prices__cell" data-label="Repair Service">Testing with a technical report</td>
+                    <td class="prices__cell" data-label="Price">1,000₽</td>
+                    <td class="prices__cell prices__cell--type--action" data-label="Deadline">
+                      <div class="prices__deadline-wrap">
+                        <span>30 - 120 min</span>
+                        <button type="button" class="prices__order-btn">
+                          <span>Order</span>
+                          <img src="./img/dropdown.svg" alt="">
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr class="prices__row">
+                    <td class="prices__cell" data-label="Repair Service">Software replacement</td>
+                    <td class="prices__cell" data-label="Price">1,000₽</td>
+                    <td class="prices__cell prices__cell--type--action" data-label="Deadline">
+                      <div class="prices__deadline-wrap">
+                        <span>30 - 120 min</span>
+                        <button type="button" class="prices__order-btn">
+                          <span>Order</span>
+                          <img src="./img/dropdown.svg" alt="">
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p class="prices__disclaimer">
+              All prices include VAT. The cost of repair is indicated for a single service. To receive a commercial proposal for ongoing maintenance, please submit a request.
+            </p>
+            <a href="#" class="prices__proposal-link">
+              <span>Get Commercial Proposal</span>
+              <img src="./img/dropdown.svg" alt="">
+            </a>
+          </div>
+        </section>
+      </main>
+
+      <footer id="footer" class="footer">
+        <div class="container footer__container">
+          <div class="footer__copy">
+            <p>&copy; 2026 NovaRepair</p>
+            <p>Developed by NovaRepair Studio</p>
+          </div>
+          <div class="footer__policy">
+            <a href="#" class="footer__policy-link">Privacy Policy</a>
+          </div>
+          <div class="footer__note">
+            <p>The information on this page is not a public offer</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>

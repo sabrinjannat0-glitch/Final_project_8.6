@@ -1,0 +1,161 @@
+@use '../variables' as vars;
+
+.catalog {
+  padding: 24px 0;
+
+  &__header {
+    padding: 16px 0;
+    background: linear-gradient(90deg, vars.$color-bg 0%, vars.$color-surface 100%);
+    border-top: 1px solid vars.$color-divider;
+    margin-bottom: 24px;
+  }
+
+  &__title {
+    font-size: 16px;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: vars.$color-muted;
+  }
+
+  &__slider {
+    width: 100%;
+    overflow: hidden;
+
+    @media (max-width: vars.$bp-sm) {
+      padding-bottom: 36px;
+    }
+  }
+
+  &__list {
+    @media (min-width: #{vars.$bp-sm + 1px}) {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    @media (min-width: vars.$bp-tablet) {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    @media (min-width: vars.$bp-laptop) {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+
+  &__item {
+    height: auto;
+
+    &--state--hidden {
+      @media (min-width: #{vars.$bp-sm + 1px}) {
+        display: none;
+      }
+    }
+  }
+
+  &__card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: vars.$color-surface;
+    border: 1px solid vars.$color-border;
+    border-radius: vars.$radius-sm;
+    padding: 16px;
+    height: 72px;
+    transition: border-color vars.$transition-fast, box-shadow vars.$transition-fast,
+      transform vars.$transition-fast;
+
+    &:hover {
+      border-color: vars.$color-accent;
+      box-shadow: vars.$shadow-card;
+      transform: translateY(-2px);
+    }
+
+    &--type--device {
+      height: 160px;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: space-between;
+    }
+  }
+
+  &__brand-logo {
+    max-height: 36px;
+    width: auto;
+    object-fit: contain;
+  }
+
+  &__device-name {
+    font-size: 16px;
+    font-weight: 500;
+    color: vars.$color-text;
+  }
+
+  &__card-arrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    align-self: flex-end;
+
+    .catalog__card:not(.catalog__card--type--device) & {
+      align-self: center;
+    }
+
+    img {
+      width: 40px;
+      height: 40px;
+    }
+  }
+
+  &__pagination {
+    @media (min-width: #{vars.$bp-sm + 1px}) {
+      display: none;
+    }
+
+    .swiper-pagination-bullet {
+      width: 12px;
+      height: 12px;
+      background-color: #dddddd;
+      opacity: 1;
+    }
+
+    .swiper-pagination-bullet-active {
+      background-color: #b5b6bc;
+    }
+  }
+
+  &__toggle-wrap {
+    margin-top: 24px;
+
+    @media (max-width: vars.$bp-sm) {
+      display: none;
+    }
+  }
+
+  &__toggle-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    color: vars.$color-text;
+    transition: color vars.$transition-fast;
+
+    &:hover {
+      color: vars.$color-accent;
+    }
+  }
+
+  &__toggle-icon {
+    width: 24px;
+    height: 24px;
+    transition: transform vars.$transition-base;
+
+    &--state--expanded {
+      transform: rotate(180deg);
+    }
+  }
+}

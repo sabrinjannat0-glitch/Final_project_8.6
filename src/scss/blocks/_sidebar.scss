@@ -1,0 +1,174 @@
+@use '../variables' as vars;
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 320px;
+  max-width: 100%;
+  height: 100vh;
+  background-color: vars.$color-surface;
+  box-shadow: vars.$shadow-sidebar;
+  z-index: 200;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 24px;
+  overflow-y: auto;
+  transform: translateX(-100%);
+  visibility: hidden;
+  transition: transform vars.$transition-base, visibility vars.$transition-base;
+
+  &--state--open {
+    transform: translateX(0);
+    visibility: visible;
+  }
+
+  @media (min-width: vars.$bp-desktop) {
+    position: sticky;
+    top: 0;
+    transform: none;
+    visibility: visible;
+    box-shadow: none;
+    flex-shrink: 0;
+    z-index: 10;
+  }
+
+  &__overlay {
+    position: fixed;
+    inset: 0;
+    background-color: vars.$color-overlay;
+    z-index: 150;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity vars.$transition-base, visibility vars.$transition-base;
+
+    &--state--visible {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    @media (min-width: vars.$bp-desktop) {
+      display: none;
+    }
+  }
+
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 36px;
+  }
+
+  &__brand {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  &__close-btn {
+    @media (min-width: vars.$bp-desktop) {
+      display: none;
+    }
+  }
+
+  &__nav {
+    margin-bottom: 32px;
+  }
+
+  &__menu {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  &__menu-item {
+    position: relative;
+
+    &--state--active {
+      color: vars.$color-muted;
+
+      &::before {
+        content: '';
+        position: absolute;
+        left: -24px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 4px;
+        height: 32px;
+        background-color: vars.$color-highlight;
+        border-radius: 0 4px 4px 0;
+      }
+    }
+  }
+
+  &__menu-link {
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color vars.$transition-fast, transform vars.$transition-fast;
+
+    &:hover,
+    &:focus-visible {
+      color: vars.$color-accent;
+      transform: translateX(4px);
+      outline: none;
+    }
+  }
+
+  &__footer {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  &__contacts {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 4px;
+  }
+
+  &__email {
+    font-size: 16px;
+    font-weight: 500;
+    transition: color vars.$transition-fast;
+
+    &:hover {
+      color: vars.$color-accent;
+    }
+  }
+
+  &__phone {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    transition: color vars.$transition-fast;
+
+    &:hover {
+      color: vars.$color-accent;
+    }
+  }
+
+  &__langs {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  &__lang-btn {
+    font-size: 16px;
+    font-weight: 500;
+    color: vars.$color-text;
+    transition: color vars.$transition-fast;
+
+    &:hover {
+      color: vars.$color-accent;
+    }
+
+    &--state--active {
+      color: vars.$color-muted;
+    }
+  }
+}

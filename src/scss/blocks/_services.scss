@@ -1,0 +1,182 @@
+@use '../variables' as vars;
+
+.services {
+  padding: 24px 0 32px;
+
+  @media (min-width: vars.$bp-desktop) {
+    padding-top: 42px;
+  }
+
+  &__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+  }
+
+  &__title {
+    position: relative;
+    padding-left: 16px;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.2;
+
+    @media (min-width: vars.$bp-tablet) {
+      padding-left: 24px;
+    }
+
+    @media (min-width: vars.$bp-desktop) {
+      padding-left: 32px;
+    }
+
+    &::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 4px;
+      height: 100%;
+      background-color: vars.$color-highlight;
+      border-radius: 0 4px 4px 0;
+    }
+  }
+
+  &__quick-actions {
+    display: none;
+    align-items: center;
+    gap: 32px;
+
+    @media (min-width: vars.$bp-desktop) {
+      display: flex;
+    }
+  }
+
+  &__action-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    color: vars.$color-text;
+    transition: color vars.$transition-fast;
+
+    &:hover {
+      color: vars.$color-accent;
+    }
+  }
+
+  &__tabs {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 8px;
+    margin-bottom: 24px;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+
+    @media (min-width: vars.$bp-desktop) {
+      flex-wrap: wrap;
+      overflow-x: visible;
+    }
+  }
+
+  &__tab {
+    flex-shrink: 0;
+  }
+
+  &__tab-link {
+    display: inline-block;
+    padding: 8px 16px;
+    font-size: 16px;
+    font-weight: 500;
+    color: vars.$color-muted;
+    border: 2px solid transparent;
+    border-radius: vars.$radius-sm;
+    white-space: nowrap;
+    transition: border-color vars.$transition-fast, color vars.$transition-fast,
+      background-color vars.$transition-fast;
+
+    &:hover {
+      color: vars.$color-text;
+    }
+
+    &--state--active {
+      background-color: vars.$color-surface;
+      border-color: vars.$color-highlight;
+      color: vars.$color-muted;
+    }
+  }
+
+  &__about {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    @media (min-width: vars.$bp-tablet) {
+      flex-direction: row;
+      align-items: flex-start;
+      gap: 36px;
+    }
+  }
+
+  &__about-text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  &__paragraph {
+    font-size: 14px;
+    line-height: 1.5;
+    color: vars.$color-text;
+
+    &--view--tablet {
+      display: none;
+
+      @media (min-width: vars.$bp-tablet) and (max-width: #{vars.$bp-laptop - 1px}) {
+        display: block;
+      }
+    }
+
+    &--view--desktop {
+      display: none;
+
+      @media (min-width: vars.$bp-laptop) {
+        display: block;
+      }
+    }
+  }
+
+  &__read-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    align-self: flex-start;
+    font-size: 16px;
+    font-weight: 500;
+    color: vars.$color-text;
+    transition: color vars.$transition-fast;
+
+    &:hover {
+      color: vars.$color-accent;
+    }
+  }
+
+  &__about-media {
+    flex: 1;
+    border-radius: vars.$radius-sm;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+}

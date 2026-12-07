@@ -1,0 +1,58 @@
+@use '../variables' as vars;
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 16px;
+  background-color: vars.$color-surface;
+  border-bottom: 1px solid vars.$color-divider;
+
+  @media (min-width: vars.$bp-tablet) {
+    padding: 18px 24px;
+  }
+
+  @media (min-width: vars.$bp-desktop) {
+    display: none;
+  }
+
+  &__left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  &__logo {
+    display: inline-flex;
+    align-items: center;
+
+    @media (min-width: vars.$bp-tablet) {
+      padding-left: 20px;
+      border-left: 2px solid vars.$color-border;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  &__contacts {
+    display: none;
+    align-items: center;
+    gap: 16px;
+    padding-right: 20px;
+    border-right: 2px solid vars.$color-border;
+
+    @media (min-width: vars.$bp-tablet) {
+      display: flex;
+    }
+  }
+
+  &__service-links {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+}

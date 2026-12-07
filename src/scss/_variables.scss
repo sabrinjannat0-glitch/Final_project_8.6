@@ -1,0 +1,33 @@
+// Colors
+$color-bg: #f8f8f8;
+$color-surface: #ffffff;
+$color-accent: #ff3e79;
+$color-accent-hover: #e02962;
+$color-highlight: #41f6d7;
+$color-text: #1b1c21;
+$color-muted: #7e7e82;
+$color-border: #eaeaea;
+$color-divider: #d9fff5;
+$color-overlay: rgba(255, 255, 255, 0.96);
+$color-backdrop: rgba(0, 0, 0, 0.45);
+
+// Typography
+$font-primary: 'TTLakes', sans-serif;
+
+// Shadows & Radii
+$shadow-card: 0 4px 12px rgba(0, 0, 0, 0.06);
+$shadow-sidebar: 16px 0 52px rgba(14, 24, 80, 0.2);
+$radius-sm: 6px;
+$radius-md: 12px;
+$radius-pill: 16px;
+
+// Breakpoints
+$bp-sm: 512px;
+$bp-tablet: 768px;
+$bp-laptop: 1024px;
+$bp-desktop: 1366px;
+$bp-wide: 1440px;
+
+// Transitions
+$transition-fast: 0.2s ease-in-out;
+$transition-base: 0.3s ease;

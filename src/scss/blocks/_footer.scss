@@ -1,0 +1,51 @@
+@use '../variables' as vars;
+
+.footer {
+  border-top: 1px solid vars.$color-divider;
+  padding: 24px 0 32px;
+  font-size: 14px;
+  color: vars.$color-muted;
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+
+    @media (min-width: vars.$bp-tablet) {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: flex-start;
+      text-align: left;
+    }
+  }
+
+  &__copy {
+    flex: 1;
+  }
+
+  &__policy {
+    flex: 1;
+
+    @media (min-width: vars.$bp-tablet) {
+      text-align: center;
+    }
+  }
+
+  &__policy-link {
+    transition: color vars.$transition-fast;
+
+    &:hover {
+      color: vars.$color-accent;
+    }
+  }
+
+  &__note {
+    flex: 1;
+
+    @media (min-width: vars.$bp-tablet) {
+      text-align: right;
+    }
+  }
+}
