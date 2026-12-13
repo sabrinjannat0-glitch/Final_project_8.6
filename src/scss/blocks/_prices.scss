@@ -25,6 +25,7 @@
     position: relative;
     width: 100%;
     margin-bottom: 24px;
+    --swiper-pagination-bottom: -6px;
   }
 
   &__table {
@@ -35,6 +36,10 @@
       display: block;
       padding-bottom: 28px;
       overflow: hidden;
+    }
+
+    @media (min-width: #{vars.$bp-sm + 1px}) {
+      display: table;
     }
 
     @media (min-width: vars.$bp-tablet) {
@@ -66,7 +71,7 @@
 
     @media (min-width: vars.$bp-desktop) {
       &:nth-child(1) {
-        width: 497px;
+        width: 473px;
       }
 
       &:nth-child(2) {

@@ -23,7 +23,9 @@
 
   &__slider {
     width: 100%;
-    overflow: hidden;
+    overflow-x: clip;
+    overflow-y: visible;
+    --swiper-pagination-bottom: -6px;
 
     @media (max-width: vars.$bp-sm) {
       padding-bottom: 28px;
@@ -89,11 +91,43 @@
   }
 
   &__brand-logo {
-    max-width: 128px;
-    max-height: 32px;
+    max-width: 130px;
+    max-height: 44px;
     width: auto;
     height: auto;
     object-fit: contain;
+
+    &--brand--lenovo {
+      width: 107px;
+    }
+
+    &--brand--bosch {
+      width: 130px;
+    }
+
+    &--brand--hp {
+      width: 36px;
+    }
+
+    &--brand--apple {
+      width: 32px;
+    }
+
+    &--brand--acer {
+      width: 93px;
+    }
+
+    &--brand--samsung {
+      width: 117px;
+    }
+
+    &--brand--viewsonic {
+      width: 128px;
+    }
+
+    &--brand--sony {
+      width: 119px;
+    }
   }
 
   &__device-name {

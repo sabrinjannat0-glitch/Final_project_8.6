@@ -51,15 +51,30 @@
   }
 
   &__service-links {
+    position: relative;
     display: flex;
     align-items: center;
     gap: 16px;
     padding-left: 20px;
-    border-left: 2px solid vars.$color-border;
+
+    &::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 2px;
+      height: 30px;
+      background-color: vars.$color-border;
+      border-radius: 1px;
+    }
 
     @media (min-width: vars.$bp-tablet) {
       padding-left: 0;
-      border-left: none;
+
+      &::before {
+        display: none;
+      }
     }
   }
 }

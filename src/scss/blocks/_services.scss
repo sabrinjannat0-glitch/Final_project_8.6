@@ -176,13 +176,14 @@
   }
 
   &__about-media {
-    flex: 1;
+    flex: none;
     margin: 0 -16px;
     height: 177px;
     border-radius: 0;
     overflow: hidden;
 
     @media (min-width: vars.$bp-tablet) {
+      flex: 1;
       margin: 0;
       height: auto;
       aspect-ratio: 535 / 309;
