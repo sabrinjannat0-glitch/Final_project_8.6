@@ -54,5 +54,12 @@
     display: flex;
     align-items: center;
     gap: 16px;
+    padding-left: 20px;
+    border-left: 2px solid vars.$color-border;
+
+    @media (min-width: vars.$bp-tablet) {
+      padding-left: 0;
+      border-left: none;
+    }
   }
 }

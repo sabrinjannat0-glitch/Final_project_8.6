@@ -4,7 +4,7 @@
   position: fixed;
   top: 0;
   left: 0;
-  width: 320px;
+  width: 100%;
   max-width: 100%;
   height: 100vh;
   background-color: vars.$color-surface;
@@ -13,11 +13,15 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: 24px;
+  padding: 18px 16px 32px;
   overflow-y: auto;
   transform: translateX(-100%);
   visibility: hidden;
   transition: transform vars.$transition-base, visibility vars.$transition-base;
+
+  @media (min-width: 361px) {
+    width: 320px;
+  }
 
   &--state--open {
     transform: translateX(0);
@@ -27,6 +31,7 @@
   @media (min-width: vars.$bp-desktop) {
     position: sticky;
     top: 0;
+    padding: 30px 24px;
     transform: none;
     visibility: visible;
     box-shadow: none;
@@ -57,7 +62,11 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin-bottom: 36px;
+    margin-bottom: 24px;
+
+    @media (min-width: vars.$bp-desktop) {
+      margin-bottom: 36px;
+    }
   }
 
   &__brand {
@@ -92,13 +101,17 @@
       &::before {
         content: '';
         position: absolute;
-        left: -24px;
+        left: -16px;
         top: 50%;
         transform: translateY(-50%);
         width: 4px;
         height: 32px;
         background-color: vars.$color-highlight;
         border-radius: 0 4px 4px 0;
+
+        @media (min-width: vars.$bp-desktop) {
+          left: -24px;
+        }
       }
     }
   }
@@ -143,8 +156,12 @@
   &__phone {
     font-size: 24px;
     font-weight: 700;
-    margin-bottom: 16px;
+    margin-bottom: 0;
     transition: color vars.$transition-fast;
+
+    @media (min-width: vars.$bp-desktop) {
+      margin-bottom: 28px;
+    }
 
     &:hover {
       color: vars.$color-accent;

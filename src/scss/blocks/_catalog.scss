@@ -1,7 +1,11 @@
 @use '../variables' as vars;
 
 .catalog {
-  padding: 24px 0;
+  padding: 0 0 25px;
+
+  @media (min-width: vars.$bp-tablet) {
+    padding: 0 0 32px;
+  }
 
   &__header {
     padding: 16px 0;
@@ -22,7 +26,7 @@
     overflow: hidden;
 
     @media (max-width: vars.$bp-sm) {
-      padding-bottom: 36px;
+      padding-bottom: 28px;
     }
   }
 
@@ -40,11 +44,16 @@
 
     @media (min-width: vars.$bp-laptop) {
       grid-template-columns: repeat(4, 1fr);
+      gap: 16px 32px;
     }
   }
 
   &__item {
     height: auto;
+
+    @media (max-width: vars.$bp-sm) {
+      width: 240px;
+    }
 
     &--state--hidden {
       @media (min-width: #{vars.$bp-sm + 1px}) {
@@ -80,8 +89,10 @@
   }
 
   &__brand-logo {
-    max-height: 36px;
+    max-width: 128px;
+    max-height: 32px;
     width: auto;
+    height: auto;
     object-fit: contain;
   }
 
@@ -118,12 +129,12 @@
     .swiper-pagination-bullet {
       width: 12px;
       height: 12px;
-      background-color: #dddddd;
+      background-color: vars.$color-dot;
       opacity: 1;
     }
 
     .swiper-pagination-bullet-active {
-      background-color: #b5b6bc;
+      background-color: vars.$color-dot-active;
     }
   }
 

@@ -62,7 +62,7 @@ function setupMobileSliders() {
 
     new Swiper(sliderEl, {
       modules: [Pagination],
-      slidesPerView: 1.25,
+      slidesPerView: 'auto',
       spaceBetween: 16,
       loop: false,
       pagination: {
@@ -71,6 +71,22 @@ function setupMobileSliders() {
       }
     })
   })
+
+  const pricesSliderEl = document.querySelector('.prices__table.swiper')
+  const pricesPaginationEl = document.querySelector('.prices__pagination')
+
+  if (pricesSliderEl && pricesPaginationEl) {
+    new Swiper(pricesSliderEl, {
+      modules: [Pagination],
+      slidesPerView: 'auto',
+      spaceBetween: 16,
+      loop: false,
+      pagination: {
+        el: pricesPaginationEl,
+        clickable: true
+      }
+    })
+  }
 }
 
 function setupExpandableGrids() {

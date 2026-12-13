@@ -21,13 +21,7 @@
     }
   }
 
-  &__copy {
-    flex: 1;
-  }
-
   &__policy {
-    flex: 1;
-
     @media (min-width: vars.$bp-tablet) {
       text-align: center;
     }
@@ -42,8 +36,6 @@
   }
 
   &__note {
-    flex: 1;
-
     @media (min-width: vars.$bp-tablet) {
       text-align: right;
     }

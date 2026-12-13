@@ -1,10 +1,10 @@
 @use '../variables' as vars;
 
 .services {
-  padding: 24px 0 32px;
+  padding: 24px 0 25px;
 
   @media (min-width: vars.$bp-desktop) {
-    padding-top: 42px;
+    padding: 42px 0 32px;
   }
 
   &__top {
@@ -12,10 +12,15 @@
     align-items: center;
     justify-content: space-between;
     margin-bottom: 24px;
+
+    @media (min-width: vars.$bp-desktop) {
+      margin-bottom: 10px;
+    }
   }
 
   &__title {
     position: relative;
+    flex-shrink: 0;
     padding-left: 16px;
     font-size: 28px;
     font-weight: 700;
@@ -44,7 +49,8 @@
   &__quick-actions {
     display: none;
     align-items: center;
-    gap: 32px;
+    justify-content: flex-end;
+    gap: 54px;
 
     @media (min-width: vars.$bp-desktop) {
       display: flex;
@@ -158,6 +164,7 @@
     align-items: center;
     gap: 8px;
     align-self: flex-start;
+    margin-top: 18px;
     font-size: 16px;
     font-weight: 500;
     color: vars.$color-text;
@@ -170,8 +177,22 @@
 
   &__about-media {
     flex: 1;
-    border-radius: vars.$radius-sm;
+    margin: 0 -16px;
+    height: 177px;
+    border-radius: 0;
     overflow: hidden;
+
+    @media (min-width: vars.$bp-tablet) {
+      margin: 0;
+      height: auto;
+      aspect-ratio: 535 / 309;
+      border-radius: vars.$radius-sm;
+    }
+
+    @media (min-width: vars.$bp-desktop) {
+      flex: 0 0 535px;
+      height: 309px;
+    }
 
     img {
       width: 100%;
